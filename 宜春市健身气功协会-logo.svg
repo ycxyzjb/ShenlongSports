@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1000 1000" width="1000" height="1000">
+  <title>宜春市健身气功协会</title>
+  <desc>圆形徽标：红黄蓝三色，太极阴阳为骨，明月（月亮之都 · 明月山）与袁河碧水为宜春意象。</desc>
+
+  <defs>
+    <clipPath id="emblem"><circle cx="500" cy="500" r="378"/></clipPath>
+    <path id="arcTop" d="M 94 500 A 406 406 0 0 1 906 500" fill="none"/>
+    <path id="arcBottom" d="M 53 500 A 447 447 0 0 0 947 500" fill="none"/>
+  </defs>
+
+  <!-- 外环：黄底 + 蓝色描边 -->
+  <circle cx="500" cy="500" r="492" fill="#FFD400"/>
+  <circle cx="500" cy="500" r="492" fill="none" stroke="#005BAC" stroke-width="14"/>
+
+  <!-- 徽心：太极阴阳 + 明月 + 水波 -->
+  <g clip-path="url(#emblem)">
+    <g transform="translate(500 500) rotate(40) scale(0.9643)">
+      <!-- 阴（水）：蓝 -->
+      <circle r="392" fill="#005BAC"/>
+      <!-- 阳（天）：红 -->
+      <path d="M -392 0 A 392 392 0 0 1 392 0 Z" fill="#DA251D"/>
+      <circle cx="196" cy="0" r="196" fill="#DA251D"/>
+      <!-- 阴阳鱼互换 -->
+      <circle cx="-196" cy="0" r="196" fill="#005BAC"/>
+      <!-- 气之流转：黄色 S 形分界 -->
+      <path d="M -392 0 A 196 196 0 0 1 0 0 A 196 196 0 0 0 392 0"
+            fill="none" stroke="#FFD400" stroke-width="60" stroke-linecap="round"/>
+      <!-- 明月（月亮之都 · 明月山） -->
+      <circle cx="60" cy="-250" r="84" fill="#FFD400"/>
+      <circle cx="88" cy="-282" r="68" fill="#DA251D"/>
+      <!-- 袁河 / 秀江之水 -->
+      <path d="M -220 212 q 50 -22 100 0 t 100 0 t 100 0" fill="none"
+            stroke="#FFD400" stroke-width="9" stroke-linecap="round"/>
+      <path d="M -192 262 q 50 -22 100 0 t 100 0 t 100 0" fill="none"
+            stroke="#FFD400" stroke-width="9" stroke-linecap="round"/>
+      <path d="M -164 312 q 50 -22 100 0 t 100 0" fill="none"
+            stroke="#FFD400" stroke-width="9" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <!-- 环内文字 -->
+  <text fill="#005BAC" font-size="68" font-weight="900" letter-spacing="26"
+        font-family="'Noto Serif CJK SC','Source Han Serif SC','Songti SC','STSong','SimSun',serif">
+    <textPath href="#arcTop" xlink:href="#arcTop" startOffset="50%" text-anchor="middle">宜春市健身气功协会</textPath>
+  </text>
+  <text fill="#005BAC" font-size="48" font-weight="700" letter-spacing="5"
+        font-family="'Times New Roman','Noto Serif',serif">
+    <textPath href="#arcBottom" xlink:href="#arcBottom" startOffset="50%" text-anchor="middle">YICHUN HEALTH QIGONG ASSOCIATION</textPath>
+  </text>
+</svg>
